@@ -4,7 +4,7 @@ NAME="video-nvidia-580xx"
 INFO="Closed source NVIDIA 580xx drivers for linux."
 VERSION="2026.03.05"
 FREEDRIVER="false"
-PRIORITY="5"
+PRIORITY="4"
 
 CLASSIDS="0300 0302"
 VENDORIDS="10de"
