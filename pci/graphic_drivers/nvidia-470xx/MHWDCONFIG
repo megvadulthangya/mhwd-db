@@ -4,7 +4,7 @@ NAME="video-nvidia-470xx"
 INFO="Closed source NVIDIA drivers for linux."
 VERSION="2023.03.23"
 FREEDRIVER="false"
-PRIORITY="4"
+PRIORITY="5"
 
 CLASSIDS="0300 0302"
 VENDORIDS="10de"
