@@ -1,6 +1,6 @@
 # mhwd Driver Config
 
-# modinfo r8168.ko.gz
+# modinfo r8168.ko.zst
 # alias: pci:v00001186d00004300sv00001186sd00004B10bc*sc*i*
 # alias: pci:v000010ECd00008168sv*sd*bc*sc*i*
 

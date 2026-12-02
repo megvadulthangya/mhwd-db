@@ -1,6 +1,6 @@
 # mhwd Driver Config
 
-# modinfo wl.ko.gz
+# modinfo wl.ko.zst
 # alias: pci:v000014E4d0000431[1235]sv*sd*bc*sc*i*
 # alias: pci:v000014E4d0000432[89ABCD]sv*sd*bc*sc*i*
 # alias: pci:v000014E4d0000435[37]sv*sd*bc*sc*i*
