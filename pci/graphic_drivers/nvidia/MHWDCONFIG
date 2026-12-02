@@ -20,7 +20,7 @@ CONKMOD="nvidia-390xx nvidia-470xx nvidia-580xx"
 MHWDCONFLICTS="video*nvidia*"
 
 # Dependencies
-DEPENDS="nvidia-utils nvidia-settings"
+DEPENDS="nvidia-utils nvidia-settings libxnvctrl"
 DEPENDS_64="lib32-nvidia-utils"
 DEPKMOD="nvidia"
 [[ "$(nvidia-recommended-driver)" == "open" ]] && DEPKMOD="nvidia-open"
