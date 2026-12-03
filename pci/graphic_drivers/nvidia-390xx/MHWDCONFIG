@@ -11,7 +11,7 @@ VENDORIDS="10de"
 DEVICEIDS=">/var/lib/mhwd/ids/pci/nvidia-390xx.ids"
 
 # Conflicts
-CONFLICTS="nvidia-utils nvidia-settings nvidia-470xx-utils nvidia-470xx-settings libxnvctrl-470xx"
+CONFLICTS="nvidia-utils nvidia-settings libxnvctrl nvidia-470xx-utils nvidia-470xx-settings libxnvctrl-470xx"
 CONFLICTS_64="lib32-nvidia-utils lib32-nvidia-470xx-utils"
 CONKMOD="nvidia nvidia-470xx"
 
@@ -44,7 +44,7 @@ post_install()
 	MHWD_FUNC_ON_MATCH 0300 10de "0400 0401 0402 0403 0407 0409 0425" fix_screen_flickering
 
 	mhwd-gpu --setmod nvidia --setxorg "${XORGFILE}"
-	
+
 	echo 'Section "ServerFlags"' >> "${XORGFILE}"
 	echo '  Option "IgnoreABI" "1"' >> "${XORGFILE}"
 	echo 'EndSection' >> "${XORGFILE}"
@@ -78,4 +78,3 @@ post_remove()
 
 	mhwd-gpu --check
 }
-
